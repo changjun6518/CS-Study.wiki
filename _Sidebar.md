@@ -1,4 +1,13 @@
 📝 Study
 
 [🛕Home](https://github.com/changjun6518/CS-Study/wiki)
-### 하이
+### 스터디 모임
+
+<details>
+<summary> 1 Weeks Study - Network </summary>
+<div markdown="1">
+
+[[21.12.27] - Study](https://github.com/changjun6518/CS-Study/wiki/%5B2021.12.27%5D-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EC%8A%A4%ED%84%B0%EB%94%94)
+
+</div>
+</details>
