@@ -9,4 +9,4 @@
 |------|---|---|
 |21.12.27|OSI 7 Layers & TCP/IP|[✅보러가기](https://github.com/changjun6518/CS-Study/wiki/%5B2021.12.27%5D-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EC%8A%A4%ED%84%B0%EB%94%94)|
 |21.12.30|TCP/UDP&HTTP/HTTPS|[✅보러가기](https://github.com/changjun6518/CS-Study/wiki/%5B2021.12.30%5D-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EC%8A%A4%ED%84%B0%EB%94%94)|
-|22.01.03|WEB&Cookie, Session, JWT|[✅보러가기](https://github.com/changjun6518/CS-Study/wiki/%5B2021.12.30%5D-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EC%8A%A4%ED%84%B0%EB%94%94)|
+|22.01.03|WEB&Cookie, Session, JWT|[✅보러가기](https://github.com/changjun6518/CS-Study/wiki/%5B2022.01.03%5D-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EC%8A%A4%ED%84%B0%EB%94%94)|
