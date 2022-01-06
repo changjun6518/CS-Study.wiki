@@ -15,7 +15,8 @@
 <details>
 <summary> 2 Weeks Study - Network </summary>
 <div markdown="1">
-[[22.01.03] - Study](https://github.com/changjun6518/CS-Study/wiki/%5B2022.01.03%5D-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EC%8A%A4%ED%84%B0%EB%94%94)
+
+[[22.01.03] - Study](https://github.com/changjun6518/CS-Study/wiki/%5B2022.01.03%5D-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EC%8A%A4%ED%84%B0%EB%94%94)  
 [[22.01.06] - Study](https://github.com/changjun6518/CS-Study/wiki/%5B2022.01.06%5D-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%8A%A4%ED%84%B0%EB%94%94)
 
 </div>
