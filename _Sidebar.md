@@ -35,5 +35,7 @@
 <div markdown="1">
 
 [[22.01.17] - Study](https://github.com/changjun6518/CS-Study/wiki/%5B2022.01.17%5D-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EC%8A%A4%ED%84%B0%EB%94%94)
+[[22.01.20] - Study](https://github.com/changjun6518/CS-Study/wiki/%5B2022.01.17%5D-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EC%8A%A4%ED%84%B0%EB%94%94)
+
 </div>
 </details>
